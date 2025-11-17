@@ -1,0 +1,20 @@
+{
+  "name": "pulse-raffle",
+  "version": "1.0.0",
+  "description": "Privacy-preserving raffle with encrypted weight using Fully Homomorphic Encryption (FHE)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.cjs --network sepolia"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "0.3.0-1",
+    "@fhevm/solidity": "^0.9.1",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.26.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "@fhevm/solidity": "^0.9.1",
+    "ethers": "^6.13.4"
+  }
+}
