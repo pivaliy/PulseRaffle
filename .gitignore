@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+dist/
+cache/
+artifacts/
+fhevmTemp/
+.vercel/
+*.log
+.DS_Store
